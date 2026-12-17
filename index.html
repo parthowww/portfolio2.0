@@ -3,98 +3,208 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Parthasarathi Adhikary: Web Engineering, UI/UX & ML Systems</title>
-<meta name="description" content="Parthasarathi Adhikary builds machine learning pipelines and quantitative systems for finance. B.Tech CSE student at SRMIST Chennai.">
-<meta name="theme-color" content="#F2F542">
-<script>document.documentElement.className += " js";</script>
-<meta property="og:type" content="website">
-<meta property="og:title" content="Parthasarathi Adhikary">
-<meta property="og:description" content="I build and stress-test ML models for markets.">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>Parthasarathi Adhikary: ML and quantitative finance</title>
+<meta name="description" content="Portfolio of Parthasarathi Adhikary: machine learning and quantitative finance. B.Tech CSE student at SRMIST Chennai.">
+<meta name="theme-color" content="#0a0a0b">
+<script>document.documentElement.className += " js";try{if(sessionStorage.getItem("pt")==="1")document.documentElement.className+=" is-transition"}catch(e){}</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Parthasarathi Adhikary","url":"https://www.parthasarathiadhikary.in","email":"parthasarathiadhikary2812@gmail.com","sameAs":["https://www.linkedin.com/in/parthasarathiadhikary2006/","https://github.com/parthowww"]}</script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/lenis.css">
+<link rel="stylesheet" href="style.css">
+<noscript><style>.loader,.curtain{display:none}.footer{visibility:visible;position:static}.footer-spacer{display:none}</style></noscript>
 </head>
 <body>
-<a class="skip" href="#work">Skip to work</a>
+<a class="skip" href="#main">Skip to content</a>
+<div class="curtain" aria-hidden="true"></div>
 
-<div class="stage" data-stage>
-<div class="field" aria-hidden="true">
-<svg id="ghosts" focusable="false"></svg>
-<svg id="trail" focusable="false"></svg>
-<svg id="nodes" focusable="false"></svg>
-<span id="head" class="head"><span class="head-t"></span></span>
+<div class="loader" aria-hidden="true">
+  <div class="loader__in">
+    <p class="loader__name">Parthasarathi Adhikary</p>
+    <p class="loader__count disp"><span id="count">000</span><i>%</i></p>
+  </div>
 </div>
-<div id="ghost-tip" class="tip" hidden></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
 
-<header class="top">
-<nav class="nav" aria-label="Main">
-<a class="pill" href="#work">Work</a>
-<a class="pill" href="/about.html">About</a>
-<a class="pill" href="#contact">Contact</a>
-</nav>
-<h1 class="name"><span>Parthasarathi</span><span>Adhikary</span></h1>
-<div class="intro">
-<p>I engineer calm web interfaces, UI/UX systems, and ML pipelines for markets. Run a simulation enough times and most paths die. This page follows the one that did not.</p>
-<p class="start" data-start><span class="t">t = 0</span></p>
-</div>
+<header class="nav" id="nav">
+  <a class="nav__logo disp" href="#top" aria-label="Parthasarathi Adhikary, back to top">PA<sup>©</sup></a>
+  <button class="nav__menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="nav__dot"></span><span id="menuTxt">Menu</span></button>
 </header>
 
-<main>
-<section id="work" class="work" aria-labelledby="work-h">
-<h2 id="work-h" class="sr">Work</h2>
-
-<article class="node node--a" data-node="left">
-<p class="t">t = 1</p>
-<h3><a class="stretch" href="/project.html?p=leaklens">LeakLens</a></h3>
-<p class="desc">Financial leak intelligence for small businesses.</p>
-<p class="more">Stack and code</p>
-<!-- Add when ready, in this order:
-<p class="desc">One line: the problem it solves.</p>
-<p class="result">One real number</p>
-<p class="stack">Python, scikit-learn. <a href="https://github.com/parthowww/REPO">Code on GitHub</a></p>
--->
-</article>
-
-<article class="node node--b" data-node="right">
-<p class="t">t = 2</p>
-<h3><a class="stretch" href="/project.html?p=nudgevest">NudgeVest</a></h3>
-<p class="desc">A behavioral micro-investing demo using Thompson Sampling and XGBoost.</p>
-<p class="more">Stack and code</p>
-</article>
-
-<article class="node node--a" data-node="left">
-<p class="t">t = 3</p>
-<h3><a class="stretch" href="/project.html?p=aerarium">Aerarium</a></h3>
-<p class="desc">A subscription and cash runway treasury ledger for startups.</p>
-<p class="more">Stack and code</p>
-</article>
-
-<p class="also" data-reveal>Also building <a href="/project.html?p=zentropy">Zentropy</a>, a telemetry and systems tool, and Xenodochy, an early-stage startup.</p>
-</section>
-
-<section id="about" class="about" aria-labelledby="about-h" data-reveal>
-<h2 id="about-h">About</h2>
-<p>B.Tech CSE student at SRMIST Chennai (9.07 CGPA), building ML pipelines and quantitative systems for finance. <a href="/about.html">Read the full profile and résumé.</a></p>
-</section>
-</main>
-
-<footer id="contact" class="contact" data-reveal>
-<span class="end" data-end aria-hidden="true"></span>
-<h2>Contact</h2>
-<a class="mail" href="mailto:parthasarathiadhikary2812@gmail.com">parthasarathiadhikary2812@<wbr>gmail.com</a>
-<p class="links">
-<button type="button" class="pill copy" data-copy="parthasarathiadhikary2812@gmail.com">Copy email</button>
-<a class="pill" href="https://www.linkedin.com/in/parthasarathiadhikary2006/" rel="me noopener" target="_blank">LinkedIn</a>
-<a class="pill" href="https://github.com/parthowww" rel="me noopener" target="_blank">GitHub</a>
-</p>
-<span class="sr" role="status" id="copy-status"></span>
-<!-- Add a resume PDF link here when you have one. -->
-<p class="fine">Illustrative paths. A simulated survivor is not a forecast.</p>
-</footer>
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Menu">
+    <ul>
+      <li><a href="#work"><b class="disp">Work</b></a></li>
+      <li><a href="#method"><b class="disp">Method</b></a></li>
+      <li><a href="about.html"><b class="disp">About</b></a></li>
+      <li><a href="#contact"><b class="disp">Contact</b></a></li>
+    </ul>
+  </nav>
+  <a class="menu__foot" href="mailto:parthasarathiadhikary2812@gmail.com">parthasarathiadhikary2812@gmail.com</a>
 </div>
 
-<script type="module" src="/src/main.js"></script>
+<div class="page" id="page">
+<main id="main">
+<span id="top"></span>
+
+  <section class="hero" id="hero">
+    <canvas class="hero__paths" id="paths" aria-hidden="true"></canvas>
+    <div class="hero__inner" id="heroInner">
+      <h1 class="hero__title disp" id="heroTitle" aria-label="Parthasarathi Adhikary">
+        <span class="line" aria-hidden="true"><span class="line__in" data-chars>Parthasarathi</span></span>
+        <span class="line line--r" aria-hidden="true"><span class="line__in"><span data-chars>Adhikary</span><sup class="reg">©26</sup></span></span>
+      </h1>
+      <div class="hero__meta">
+        <p class="hero__bio">B.Tech CSE student at SRMIST. I build machine-learning pipelines for finance, then try to break them before anyone else does.</p>
+        <p class="hero__open">Open to internships and analyst-track roles.</p>
+        <a class="badge" href="#statement" aria-label="Scroll down"><span class="badge__arrow">↓</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement" id="statement" aria-label="Statement">
+    <p class="statement__text disp" id="stText">I build machine-learning pipelines for finance, then spend most of my time trying to <em>break them</em>. Leakage, lucky paths, models nobody can explain: that is where the real work is.</p>
+  </section>
+
+  <section class="work" id="work" aria-labelledby="workH">
+    <header class="sec-head">
+      <h2 class="disp" id="workH"><span class="mask"><span class="up">Things I built</span></span><span class="mask"><span class="up">and tried to <em>break</em></span></span></h2>
+    </header>
+
+    <div class="stack">
+      <article class="card" style="--i:0;--c:#141416" data-cursor="View">
+        <div class="card__in">
+          <div class="card__text">
+            <h3 class="disp">LeakLens</h3>
+            <p>Upload an expense CSV and it flags duplicate payments, price hikes and spending surges, with the transactions behind each finding.</p>
+            <p class="built">Built with Next.js, TypeScript and Supabase.</p>
+            <a class="btn" href="project.html?p=leaklens" data-magnetic>Read the case <i>↗</i></a>
+          </div>
+          <div class="card__media"><div class="frame"><img src="assets/shots/leaklens-leaks.webp" width="1440" height="900" alt="LeakLens leak detection hub listing duplicate payments and price hikes" loading="lazy"></div></div>
+          <div class="card__shade"></div>
+        </div>
+      </article>
+
+      <article class="card" style="--i:1;--c:#1a1512" data-cursor="View">
+        <div class="card__in">
+          <div class="card__text">
+            <h3 class="disp">NudgeVest</h3>
+            <p>Picks small deposit nudges from simulated daily transactions using a Thompson Sampling bandit and an XGBoost model.</p>
+            <p class="built">Built with Python, FastAPI and XGBoost.</p>
+            <a class="btn" href="project.html?p=nudgevest" data-magnetic>Read the case <i>↗</i></a>
+          </div>
+          <div class="card__media">
+            <div class="frame frame--viz">
+              <svg viewBox="0 0 600 380" role="img" aria-label="Illustrative chart of a bandit's reward rising as it learns which nudge works">
+                <g class="viz__grid"><path d="M0 95H600M0 190H600M0 285H600"/></g>
+                <path class="viz__line viz__line--soft" d="M0 300 C60 296 90 270 140 280 S220 230 270 240 S350 190 400 175 S500 120 600 96" pathLength="1"/>
+                <path class="viz__line" d="M0 322 C70 315 110 300 160 270 S250 210 300 190 S400 120 450 96 S540 64 600 52" pathLength="1"/>
+                <circle class="viz__dot" cx="600" cy="52" r="7"/>
+                <text x="16" y="28" class="viz__t">Illustrative chart: reward rises as the bandit learns.</text>
+              </svg>
+            </div>
+          </div>
+          <div class="card__shade"></div>
+        </div>
+      </article>
+
+      <article class="card" style="--i:2;--c:#111318" data-cursor="View">
+        <div class="card__in">
+          <div class="card__text">
+            <h3 class="disp">Aerarium</h3>
+            <p>Audits SaaS contracts, finds unused seats, and shows how much extra cash runway the savings buy.</p>
+            <p class="built">Built with Node.js, Express and SQLite.</p>
+            <a class="btn" href="project.html?p=aerarium" data-magnetic>Read the case <i>↗</i></a>
+          </div>
+          <div class="card__media"><div class="frame"><img src="assets/shots/aerarium-console.webp" width="1440" height="760" alt="Aerarium treasury console showing survival runway and spend leaks" loading="lazy"></div></div>
+          <div class="card__shade"></div>
+        </div>
+      </article>
+
+      <article class="card" style="--i:3;--c:#17141b" data-cursor="View">
+        <div class="card__in">
+          <div class="card__text">
+            <h3 class="disp">Zentropy</h3>
+            <p>Minimalist observability for microservices: p99 latency, uptime and incidents, handled inline.</p>
+            <p class="built">Built with Node.js, Express and SQLite.</p>
+            <a class="btn" href="project.html?p=zentropy" data-magnetic>Read the case <i>↗</i></a>
+          </div>
+          <div class="card__media"><div class="frame"><img src="assets/shots/zentropy-console.webp" width="1440" height="900" alt="Zentropy dashboard listing monitored endpoints with status, latency and uptime" loading="lazy"></div></div>
+          <div class="card__shade"></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="ticker" aria-hidden="true">
+    <div class="ticker__row"><div class="ticker__in disp"><span>Machine learning</span><span class="o">Quant finance</span><span>Monte Carlo</span><span class="o">Backtesting</span></div></div>
+    <div class="ticker__row ticker__row--b"><div class="ticker__in disp"><span class="o">Leakage-proof</span><span>Stress-tested</span><span class="o">Reproducible</span><span>Explainable</span></div></div>
+  </section>
+
+  <section class="method" id="method" aria-labelledby="methodH">
+    <div class="method__pin" id="methodPin">
+      <h2 class="sr" id="methodH">Method</h2>
+      <div class="method__track" id="methodTrack">
+        <svg class="method__path" id="methodSvg" aria-hidden="true" focusable="false"><path id="mPath" pathLength="1"/><circle id="mDot" r="7"/></svg>
+        <article class="panel">
+          <span class="panel__no disp" aria-hidden="true">01</span>
+          <h3 class="disp">Break<br>it.</h3>
+          <p>Leakage-proof validation: group-aware and out-of-time splits, with preprocessing fitted inside each fold. If a score looks too good, it usually is.</p>
+        </article>
+        <article class="panel">
+          <span class="panel__no disp" aria-hidden="true">02</span>
+          <h3 class="disp">Simulate<br>it.</h3>
+          <p>Monte Carlo before conclusions. One lucky path proves nothing; thousands of them show the shape of the risk.</p>
+        </article>
+        <article class="panel">
+          <span class="panel__no disp" aria-hidden="true">03</span>
+          <h3 class="disp">Explain<br>it.</h3>
+          <p>Interpretable evidence and reproducible calculations, especially when a model touches a financial decision.</p>
+        </article>
+        <div class="panel panel--end"><p>That is the whole method. Here is what I am up to now.</p></div>
+      </div>
+      <div class="method__bar" aria-hidden="true"><i id="mBar"></i></div>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="aboutH">
+    <header class="sec-head">
+      <h2 class="disp" id="aboutH"><span class="mask"><span class="up">Where I am</span></span><span class="mask"><span class="up">right <em>now</em></span></span></h2>
+    </header>
+    <ul class="now">
+      <li class="now__row"><a href="about.html#education"><span class="now__t"><b class="disp">B.Tech CSE, SRMIST</b><span class="now__sub">Chennai, expected 2028</span></span><i aria-hidden="true">↗</i></a></li>
+      <li class="now__row"><a href="https://github.com/xenodochy-com" target="_blank" rel="noopener noreferrer"><span class="now__t"><b class="disp">Xenodochy</b><span class="now__sub">Founding team, in progress</span></span><i aria-hidden="true">↗</i></a></li>
+      <li class="now__row"><a href="about.html#experience"><span class="now__t"><b class="disp">Safara</b><span class="now__sub">Smart India Hackathon 2026</span></span><i aria-hidden="true">↗</i></a></li>
+      <li class="now__row"><a href="#contact"><span class="now__t"><b class="disp">Looking for</b><span class="now__sub">Internships and analyst-track roles</span></span><i aria-hidden="true">↗</i></a></li>
+    </ul>
+  </section>
+
+</main>
+</div>
+
+<div class="footer-spacer" id="contact"></div>
+<footer class="footer" id="footer">
+  <div class="footer__in" id="footerIn">
+    <h2 class="footer__big disp">Let’s<br>talk.</h2>
+    <div class="footer__row">
+      <a class="footer__mail" href="mailto:parthasarathiadhikary2812@gmail.com">parthasarathiadhikary2812@gmail.com</a>
+      <a class="footer__btn" href="mailto:parthasarathiadhikary2812@gmail.com" data-magnetic><span>Say hello</span></a>
+    </div>
+    <ul class="footer__links">
+      <li><a href="https://www.linkedin.com/in/parthasarathiadhikary2006/" target="_blank" rel="me noopener noreferrer">LinkedIn ↗</a></li>
+      <li><a href="https://github.com/parthowww" target="_blank" rel="me noopener noreferrer">GitHub ↗</a></li>
+      <li><a href="resume.pdf" target="_blank" rel="noopener">Résumé ↗</a></li>
+      <li class="footer__c">© 2026 Parthasarathi Adhikary</li>
+    </ul>
+  </div>
+</footer>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="common.js"></script>
+<script src="home.js"></script>
 </body>
 </html>

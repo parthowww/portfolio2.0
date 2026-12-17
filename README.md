@@ -1,22 +1,42 @@
-# Portfolio
+# Portfolio: Parthasarathi Adhikary
 
-Vite + vanilla JS. No framework.
+Dark, scroll-driven portfolio. Plain HTML, CSS and JavaScript; no build step.
 
-    npm install
-    npm run dev       # http://localhost:5173
-    npm run build     # outputs dist/
-    npm run preview   # serves dist/
+## Run it
 
-Vercel detects Vite automatically (build: `npm run build`, output: `dist`).
+```
+node server.js
+```
+
+Open the address it prints (usually http://localhost:3003). Any static server also works
+(`python -m http.server 3003`). Nothing to install: GSAP, ScrollTrigger and Lenis are in `vendor/`.
+
+## Pages
+
+- `index.html` home: preloader, hero, statement, stacking project cards, ticker, pinned sideways method, "now" list
+- `about.html` profile, education, experience, toolkit, learning
+- `project.html?p=leaklens` (also `nudgevest`, `aerarium`, `zentropy`) case study built from `projects.js`:
+  summary, why it matters, screenshots, sequence diagram, stack, next project
+- Orange curtain transition between pages. The counting preloader plays once per browser session.
 
 ## Edit content
 
-- Project cards are `<article class="node">` in `index.html`. The commented block inside each shows the lines to add: description, one result, stack and repo link.
-- Add email, LinkedIn and resume links in the Contact block.
-- `src/main.js` draws the path from the card positions. Keep `data-node="left"` and `data-node="right"` alternating.
-- `public/404.html` is the custom not-found page.
+- Project text, stack and diagrams: `projects.js`. Screenshots: `assets/shots/`.
+- Home project cards: the `.card` blocks in `index.html`.
+- Résumé: replace `resume.pdf`. Email and links: footer block in each HTML file (same in all three).
+- Colours and fonts: CSS variables at the top of `style.css`.
 
-## Project pages
+## Add a project
 
-- Text, stack and screenshot captions live in `src/projects.js`.
-- Screenshots are in `public/shots/`. Add a file there and an entry under `shots` to show it.
+1. Add an entry in `projects.js` (copy an existing one) and put screenshots in `assets/shots/`.
+2. Copy a `<article class="card">` in `index.html` and point its button to `project.html?p=<key>`.
+
+## Files
+
+`common.js` shared behaviour (smooth scroll, transitions, menu, cursor, footer) ·
+`home.js` · `inner.js` (about and project pages) · `project.js` (fills the case-study template)
+
+## Notes
+
+- Reduced motion: all animation is switched off and content shows as a plain scrolling page.
+- Deploy: upload the folder to any static host (Vercel, Netlify, GitHub Pages). Page URLs use `.html`.

@@ -4,52 +4,106 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Project | Parthasarathi Adhikary</title>
-<meta name="theme-color" content="#F2F542">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="description" content="Case study from the portfolio of Parthasarathi Adhikary.">
+<meta name="theme-color" content="#0a0a0b">
+<script>document.documentElement.className += " js";try{if(sessionStorage.getItem("pt")==="1")document.documentElement.className+=" is-transition"}catch(e){}</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/lenis.css">
+<link rel="stylesheet" href="style.css">
+<noscript><style>.loader,.curtain{display:none}.footer{visibility:visible;position:static}.footer-spacer{display:none}</style></noscript>
 </head>
 <body>
-<main class="detail">
-<nav class="nav" aria-label="Main">
-<a class="pill" href="/#work">Back to work</a>
-<a class="pill" href="/about.html">About</a>
-</nav>
-<h1 class="detail-name" id="p-name"></h1>
-<p class="lede" id="p-summary"></p>
-<section class="business-case" id="p-business-wrap" aria-labelledby="business-h">
-<h2 id="business-h">Business case</h2>
-<div class="business-grid">
-<article>
-<h3>Potential customers</h3>
-<p id="p-customer"></p>
-</article>
-<article>
-<h3>Commercial opportunity</h3>
-<p id="p-opportunity"></p>
-</article>
+<a class="skip" href="#main">Skip to content</a>
+<div class="curtain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+
+<header class="nav" id="nav">
+  <a class="nav__logo disp" href="index.html" aria-label="Parthasarathi Adhikary, home">PA<sup>©</sup></a>
+  <button class="nav__menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="nav__dot"></span><span id="menuTxt">Menu</span></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Menu">
+    <ul>
+      <li><a href="index.html#work"><b class="disp">Work</b></a></li>
+      <li><a href="index.html#method"><b class="disp">Method</b></a></li>
+      <li><a href="about.html"><b class="disp">About</b></a></li>
+      <li><a href="#contact"><b class="disp">Contact</b></a></li>
+    </ul>
+  </nav>
+  <a class="menu__foot" href="mailto:parthasarathiadhikary2812@gmail.com">parthasarathiadhikary2812@gmail.com</a>
 </div>
-</section>
-<section class="uml-section" id="p-uml-wrap" aria-labelledby="uml-h">
-<h2 id="uml-h">UML sequence diagram</h2>
-<p class="uml-note">Follow the messages between people and system components, in order.</p>
-<div class="uml-frame" id="p-uml"></div>
-</section>
-<section class="shots" id="p-shots-wrap" aria-labelledby="shots-h">
-<h2 id="shots-h">Screenshots</h2>
-<div id="p-shots"></div>
-</section>
-<section class="stack" id="p-stack-wrap" aria-labelledby="stack-h">
-<h2 id="stack-h">Stack</h2>
-<dl id="p-stack"></dl>
-</section>
-<div class="actions">
-<a class="repo" id="p-repo" href="https://github.com/parthowww">View code on GitHub</a>
-<a class="next" id="p-next" href="/">Next project</a>
-</div>
+
+<div class="page" id="page">
+<main id="main">
+  <section class="phero" id="pheroS">
+    <h1 class="phero__title disp" id="pageTitle"><span class="line" aria-hidden="true"><span class="line__in" data-chars id="pName"></span></span></h1>
+    <div class="phero__row">
+      <p class="phero__lede" id="pSummary"></p>
+      <div class="phero__actions">
+        <a class="btn" id="pRepo" href="https://github.com/parthowww" target="_blank" rel="noopener noreferrer">View the code <i>↗</i></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="pBusiness" aria-labelledby="bizH">
+    <h2 class="block__title disp" id="bizH"><span class="mask"><span class="up">Why it matters</span></span></h2>
+    <div class="cols2">
+      <div><h3 class="disp">Who it is for</h3><p id="pCustomer"></p></div>
+      <div><h3 class="disp">The opportunity</h3><p id="pOpportunity"></p></div>
+    </div>
+  </section>
+
+  <section class="block" id="pShotsWrap" aria-labelledby="shotH">
+    <h2 class="block__title disp" id="shotH"><span class="mask"><span class="up">In use</span></span></h2>
+    <div class="shots" id="pShots"></div>
+  </section>
+
+  <section class="block" id="pUmlWrap" aria-labelledby="umlH">
+    <h2 class="block__title disp" id="umlH"><span class="mask"><span class="up">How it works</span></span></h2>
+    <p class="uml-note">A sequence diagram: follow the messages between people and system components, in order. Solid arrows are calls, dashed arrows are returns.</p>
+    <div class="uml-wrap" id="pUml" tabindex="0" role="region" aria-label="Sequence diagram, scrollable"></div>
+  </section>
+
+  <section class="block" aria-labelledby="stackH">
+    <h2 class="block__title disp" id="stackH"><span class="mask"><span class="up">Stack</span></span></h2>
+    <ul class="facts" id="pStack"></ul>
+  </section>
+
+  <a class="next" id="pNext" href="index.html#work" data-cursor="Next">
+    <p class="next__label">Next project</p>
+    <p class="next__name disp"><span id="pNextName">Back to work</span> <i aria-hidden="true">→</i></p>
+  </a>
 </main>
-<dialog id="lightbox" aria-label="Screenshot preview"><img id="lightbox-img" alt=""><button type="button" id="lightbox-close" class="repo">Close</button></dialog>
-<script type="module" src="/src/project.js"></script>
+</div>
+
+<div class="footer-spacer" id="contact"></div>
+<footer class="footer" id="footer">
+  <div class="footer__in" id="footerIn">
+    <h2 class="footer__big disp">Let’s<br>talk.</h2>
+    <div class="footer__row">
+      <a class="footer__mail" href="mailto:parthasarathiadhikary2812@gmail.com">parthasarathiadhikary2812@gmail.com</a>
+      <a class="footer__btn" href="mailto:parthasarathiadhikary2812@gmail.com" data-magnetic><span>Say hello</span></a>
+    </div>
+    <ul class="footer__links">
+      <li><a href="https://www.linkedin.com/in/parthasarathiadhikary2006/" target="_blank" rel="me noopener noreferrer">LinkedIn ↗</a></li>
+      <li><a href="https://github.com/parthowww" target="_blank" rel="me noopener noreferrer">GitHub ↗</a></li>
+      <li><a href="resume.pdf" target="_blank" rel="noopener">Résumé ↗</a></li>
+      <li class="footer__c">© 2026 Parthasarathi Adhikary</li>
+    </ul>
+  </div>
+</footer>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="common.js"></script>
+<script src="projects.js"></script>
+<script src="project.js"></script>
+<script src="inner.js"></script>
 </body>
 </html>
